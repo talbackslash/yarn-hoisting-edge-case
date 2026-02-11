@@ -1,0 +1,12 @@
+{
+  "name": "test-edge-case",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@mcp-ui/server": "^5.16.3",
+    "@modelcontextprotocol/sdk": "^1.20.2"
+  }
+}
