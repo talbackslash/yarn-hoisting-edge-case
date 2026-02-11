@@ -1,12 +1,16 @@
 {
   "name": "test-edge-case",
   "private": true,
-  "type": "module",
   "scripts": {
-    "start": "node index.mjs"
+    "build": "tsc",
+    "start": "node dist/index.js"
   },
   "dependencies": {
     "@mcp-ui/server": "^5.16.3",
     "@modelcontextprotocol/sdk": "^1.20.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
   }
 }
